@@ -37,7 +37,10 @@ struct PlaceBottomSliderView<Content: View>: View {
         .frame(width: itemWidth, alignment: .leading)
         .offset(x: -CGFloat(currentIndex) * itemWidth)
         .offset(x: translation)
-        .animation(.interactiveSpring(response: 1.0, dampingFraction: 0.7, blendDuration: 0.1))
+        .animation(
+            .interactiveSpring(response: 1.0, dampingFraction: 0.7, blendDuration: 0.1),
+            value: currentIndex
+        )
         .gesture(gesture)
     }
     

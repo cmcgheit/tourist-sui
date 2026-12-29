@@ -21,7 +21,7 @@ struct MapMarker: View {
                 .frame(width: 10, height: 10)
                 .scaleEffect(animate ? 8.0 : 1.0)
                 .opacity(animate ? 0.1 : 1.0)
-                .animation(Animation.linear(duration: 2.5).repeatForever(autoreverses: false))
+                .animation(.linear(duration: 2.5).repeatForever(autoreverses: false), value: animate)
             
             GeometryReader { geometry in
                 ZStack {
